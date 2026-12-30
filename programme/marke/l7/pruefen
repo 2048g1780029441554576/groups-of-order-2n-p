@@ -1,0 +1,32 @@
+#!/usr/bin/env bash
+# Aus der Projektwurzel. Alle Läufe mit eigener Messung, sequenziell.
+set -euo pipefail
+export PYTHONOPTIMIZE=0
+P=programme/marke/l7
+D=daten/marke/l7
+mkdir -p "$D"
+messung_l7(){
+    local label=$1 threads=$2 gib=$3
+    shift 3
+    ./rechne "$threads" "$gib" /usr/bin/time -f '%U %S %e %M' -o "$D/$label.zeit" "$@" >"$D/$label.log"
+    echo "$label $(cat "$D/$label.zeit")"
+}
+for test in zahlen beispiele protokolle; do
+    messung_l7 "${test}_probe" 1 1 python3 -B "$P/$test.py" probe
+    messung_l7 "$test" 1 1 python3 -B "$P/$test.py"
+done
+messung_l7 aktion 1 1 python3 -B programme/marke/l6/aktion.py
+cmp daten/marke/l6/aktion.log "$D/aktion.log"
+messung_l7 enprobe 1 1 python3 -B beweis/en/pruefe.py prim_tab
+messung_l7 en 1 1 bash -ec 'for f in c1 c2 c3 titel schluss nachpruefen anhang quellen ziele_tab titel_tab schluss_taba schluss_tabb schluss_tabc klassen_tab prim_tab; do echo "$f"; python3 -B beweis/en/pruefe.py "$f"; done; python3 -B beweis/tabellen.py --check'
+messung_l7 kurzprobe 1 2 python3 -B -c "import sys; sys.path.insert(0,'programme'); import nachpruefen as n; a,h=n.check.ab_tables(),n.check.h_tables(); print(len(a),len(h),n.check.calibrate(a,h)); print(len(n.werte.normal()),len(n.werte.operators()))"
+# Die Shellfassung des Projekts würde hier 5 Threads und 8 GiB fordern.
+messung_l7 kurz 4 5 python3 -B -c "import sys; sys.path.insert(0,'programme'); import nachpruefen as n; n.RUN=n.Path('daten/marke/l7'); n.main()"
+tail -1 "$D/kurz.log"
+messung_l7 bau 1 2 g++ -O3 -march=native -std=c++20 -fopenmp -DVERGLEICH programme/rahmen/l3/op.cpp -o "$D/vergleich"
+for n in 7 9;do
+    messung_l7 "op$n" 2 2 "$D/vergleich" 2 "$n" 3 2 3 3 2>"$D/op$n.err"
+done
+messung_l7 buendelprobe 1 1 python3 -B "$P/buendel.py" probe
+messung_l7 buendel 2 2 python3 -B "$P/buendel.py"
+cat "$D/buendel.log"
