@@ -1,0 +1,11 @@
+#!/bin/bash
+set -eu
+: "${OMP_NUM_THREADS:?}"
+p=programme/marke/m5; d=daten/marke/m5
+for j in "$@"; do
+ IFS=_ read -r prime idx n <<< "$j"
+ f="$d/test_$j"
+ /usr/bin/time -f '%U %S %e %M' -o "$f.zeit" "$p/test" "$prime" "$idx" "$n" >"$f.out" 2>"$f.log"
+ cat "$f.zeit";tail -2 "$f.log"
+ cmp "$f.out" "daten/wirkung/a300000_p${prime}_j${idx}_n$n.txt"
+done

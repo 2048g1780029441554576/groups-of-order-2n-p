@@ -1,0 +1,7 @@
+#!/bin/bash
+set -eu
+: "${OMP_NUM_THREADS:?}"
+ulimit -c 0
+f=daten/marke/m5/$1; shift
+/usr/bin/time -f '%U %S %e %M' -o "$f.zeit" "$@" > "$f.txt" 2> "$f.log" || { tail "$f.log";exit 1; }
+echo "$f" $(cat "$f.zeit")

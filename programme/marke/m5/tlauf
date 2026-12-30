@@ -1,0 +1,8 @@
+#!/bin/bash
+set -eu
+p=programme/marke/m5
+for n in "$@"; do
+  mapfile -t ps < <(awk 'length($1)==4 {print $1}' "daten/marke/m5/plan$n")
+  "$p/zeit" t$n "$p/falt" "$n" 0 "${ps[@]}"
+  PYTHONPATH=$p python3 -B -c "import kontrolle as k; k.falt($n)"
+done

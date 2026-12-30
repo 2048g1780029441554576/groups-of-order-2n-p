@@ -1,0 +1,12 @@
+#!/bin/bash
+set -eu
+p=programme/marke/m5; d=daten/marke/m5
+for n in "${@:2}"; do
+  mapfile -t ps < <(awk 'length($1)==4 {print $1}' "$d/plan$n")
+  for j in 2 3 4; do
+    tag=v${j}n$n
+    if [[ $1 != 0 ]];then tag=p$tag;fi
+    "$p/zeit" "$tag" env ZIEL="$j" "$p/vier" "$1" "$d/v${j}_" "${ps[@]}"
+  done
+  if [[ $1 == 0 ]];then PYTHONPATH=$p python3 -B -c "import kontrolle as k;k.vier($n)";fi
+done

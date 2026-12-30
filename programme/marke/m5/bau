@@ -1,0 +1,12 @@
+#!/bin/bash
+set -eu
+: "${OMP_NUM_THREADS:?}"
+p=programme/marke/m5; d=daten/marke/m5; export TMPDIR="$PWD/$d"
+for v in "$@"; do
+ src=$v; flags=()
+ case $v in
+  frei) src=hoch; flags=(-DFREI -DWECHSEL);;
+  falt) src=hoch; flags=(-DFREI -DWECHSEL -DFALT);;
+ esac
+ /usr/bin/time -f '%U %S %e %M' -o "$d/bau_$v.zeit" g++ -O3 -march=native -std=c++20 -fopenmp -I basis4096/basis2048/eltern -I programme/marke "${flags[@]}" "$p/$src.cpp" -o "$p/$v"
+done
