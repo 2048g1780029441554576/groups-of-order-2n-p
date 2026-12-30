@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+export PYTHONOPTIMIZE=0 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+D=daten/marke/l9
+label=$1
+shift
+./rechne "$1" "$2" /usr/bin/time -f '%U %S %e %M' -o "$D/$label.zeit" "${@:3}" >"$D/$label.log" 2>"$D/$label.err" || { tail -12 "$D/$label.err"; exit 1; }
+cat "$D/$label.zeit"
+tail -4 "$D/$label.log"

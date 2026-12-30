@@ -1,0 +1,16 @@
+#!/bin/bash
+set -euo pipefail
+D=$(realpath daten/marke/l9); W=$D/test/programme/wirkung
+A=$D/test/programme/ohne
+mkdir -p "$A"
+cp "$W"/{lauf11b.sh,lauf11b.py,gemein11b.py} "$A"
+test ! -e "$A/wirkung11b"
+export OPENBLAS_NUM_THREADS=1
+X=$(mktemp -d "$D/shell_XXXXXX")
+/usr/bin/time -f '%U %S %e %M' -o "$D/shellprobe.zeit" "$W/lauf11b.sh" 3 1 5 "2:1 3:1 4:1" 1 "$X/probe" >"$D/shellprobe.log" 2>"$D/shellprobe.err"
+/usr/bin/time -f '%U %S %e %M' -o "$D/shell.zeit" "$W/lauf11b.sh" 3 1 7 "2:3 3:3 4:3 5:3 6:3" 1 "$X/voll" >"$D/shell.log" 2>"$D/shell.err"
+rc=0
+/usr/bin/time -f '%U %S %e %M' -o "$D/ohne.zeit" "$A/lauf11b.sh" 3 1 7 "2:3 3:3 4:3 5:3 6:3" 1 "$X/ohne" >"$D/ohne.log" 2>"$D/ohne.err" || rc=$?
+test "$rc" = 1
+grep 'Programm fehlt' "$D/ohne.err"
+cat "$D"/{shellprobe,shell}.log

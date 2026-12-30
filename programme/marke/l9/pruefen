@@ -1,0 +1,57 @@
+#!/bin/bash
+# Aufruf aus der Projektwurzel. Wiederholung auf den eigenen Kopien und Übersetzungen von L9.
+set -euo pipefail
+D=daten/marke/l9
+P=programme/marke/l9
+W=$D/test/programme/wirkung
+case ${1:-} in ''|--eltern) ;; *) echo "bash $P/pruefen [--eltern]" >&2; exit 2;; esac
+for f in "$W"/*; do cmp "$f" "programme/wirkung/${f##*/}"; done
+for f in "$D"/test/ergebnisse/*.csv; do cmp "$f" "ergebnisse/${f##*/}"; done
+diff -qr "$D/stand" daten/wirkung/n11b
+Z=$(mktemp -d "$D/wiederholung_XXXXXX")
+echo "$Z"
+lauf(){
+    local label=$1 t=$2 g=$3
+    shift 3
+    bash "$P/zeit" "${Z##*/}/$label" "$t" "$g" env OMP_NUM_THREADS=1 "$@"
+}
+testreihe(){
+    local label=$1
+    shift
+    lauf "$label" 1 1 python3 -B "$P/$label.py" "$@"
+}
+# Maximal zwei gleichzeitige Aufrufe, zusammen höchstens drei Threads und vier GiB.
+(
+    lauf teileprobe 1 1 python3 -B "$P/pruefdaten.py" probe
+    for j in 0 1; do lauf "teile$j" 1 2 python3 -B "$P/pruefdaten.py" "$j"; done
+    lauf kprobe 1 1 python3 -B "$P/klassen.py" 3
+    testreihe klassen 8
+    lauf vprobe 1 1 python3 -B "$P/vergleich.py" probe
+    testreihe vergleich
+    lauf sp 1 1 python3 -B "$W/satz5_pruef.py" 3 1 4
+    lauf satz 1 1 bash "$P/satz"
+    cmp "$Z/satz.log" "$D/opus_satz.log"
+    for x in '3 1' '5 2'; do
+        set -- $x
+        lauf "tprobe$1" 1 1 python3 -B "$P/transport.py" "$@" probe
+        lauf "transport$1" 1 1 python3 -B "$P/transport.py" "$@"
+    done
+    lauf nprobe 1 1 python3 -B "$P/versuche.py" probe
+    testreihe versuche
+    lauf aprobe 1 1 python3 -B "$P/ausfall.py" probe
+    testreihe ausfall
+) > "$Z/pruefungen.txt" & a=$!
+b=
+if [[ ${1:-} == --eltern ]]; then
+    (
+        lauf elternprobe 2 1 python3 -B "$P/spur.py" probe
+        lauf elternklein 2 1 python3 -B "$P/spur.py" klein
+        for j in 0 1; do lauf "eltern$j" 2 2 python3 -B "$P/spur.py" "$j"; done
+    ) > "$Z/eltern.txt" & b=$!
+fi
+s=0
+wait "$a" || s=1
+if [[ $b ]]; then wait "$b" || s=1; fi
+if [[ $s != 0 ]]; then echo "Fehler siehe $Z" >&2; exit 1; fi
+grep '^Ordnung' "$Z"/teile[01].log
+echo 'Kontrollen bestanden'
