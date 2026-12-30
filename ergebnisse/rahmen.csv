@@ -1,0 +1,509 @@
+n;Teil;Profil;Anzahl;Status;Weg
+10;B1;2,2,3,3;122;bestätigt;Rahmen + ANUPQ + M1
+10;B1;2,3,2,3;272;bestätigt;Rahmen + ANUPQ + M1
+10;B1;2,3,3,2;3928;bestätigt;Rahmen + ANUPQ + M1
+10;B1;2,3,4,1;776;bestätigt;Rahmen + ANUPQ + M1
+10;B1;3,2,3,2;32540;bestätigt;Rahmen + ANUPQ + M1
+10;B1;3,3,2,2;300972;bestätigt;Rahmen + ANUPQ + M1
+10;B1;3,3,3,1;956460;bestätigt;Rahmen + ANUPQ + M1
+10;B1;3,4,2,1;1123756;bestätigt;Rahmen + ANUPQ + M1
+10;B1;3,5,1,1;24475;bestätigt;Rahmen + Ketten + M1
+10;B1;4,2,2,2;161946;bestätigt;Rahmen + ANUPQ + M1
+10;B1;4,2,3,1;2854753;bestätigt;Rahmen + ANUPQ + M1
+10;B1;4,3,2,1;12418702;bestätigt;Rahmen + ANUPQ + M1
+10;B1;4,4,1,1;4146324;bestätigt;Rahmen + Ketten + M1
+10;B1;5,2,2,1;2539720;bestätigt;Rahmen + ANUPQ + M1
+10;B1;5,3,1,1;37263482;bestätigt;Rahmen + Ketten + M1
+10;B1;6,2,1,1;377947;bestätigt;Rahmen + Ketten + M1
+10;B1;7,1,1,1;150;bestätigt;Rahmen + Ketten + M1
+10;B1;2,2,2,2,2;590;bestätigt;Rahmen + ANUPQ
+10;B1;2,2,3,1,2;332;bestätigt;Rahmen + ANUPQ
+10;B1;2,2,3,2,1;1433;bestätigt;Rahmen + ANUPQ
+10;B1;2,3,2,1,2;1540;bestätigt;Rahmen + ANUPQ
+10;B1;2,3,2,2,1;4862;bestätigt;Rahmen + ANUPQ
+10;B1;2,3,3,1,1;4275;bestätigt;Rahmen + ANUPQ
+10;B1;3,2,2,1,2;7964;bestätigt;Rahmen + ANUPQ
+10;B1;3,2,2,2,1;23062;bestätigt;Rahmen + ANUPQ
+10;B1;3,2,3,1,1;36834;bestätigt;Rahmen + ANUPQ
+10;B1;3,3,2,1,1;301994;bestätigt;Rahmen + ANUPQ
+10;B1;3,4,1,1,1;43895;bestätigt;Rahmen + ANUPQ + Ketten
+10;B1;4,2,2,1,1;240221;bestätigt;Rahmen + ANUPQ
+10;B1;4,3,1,1,1;279735;bestätigt;Rahmen + ANUPQ + Ketten
+10;B1;5,2,1,1,1;46309;bestätigt;Rahmen + ANUPQ + Ketten
+10;B1;6,1,1,1,1;121;bestätigt;Rahmen + Ketten
+10;B1;2,2,2,1,2,1;964;bestätigt;Rahmen + ANUPQ
+10;B1;2,2,2,2,1,1;1441;bestätigt;Rahmen + ANUPQ
+10;B1;2,2,3,1,1,1;749;bestätigt;Rahmen + ANUPQ
+10;B1;2,3,2,1,1,1;2597;bestätigt;Rahmen + ANUPQ
+10;B1;3,2,2,1,1,1;27638;bestätigt;Rahmen + ANUPQ
+10;B1;3,3,1,1,1,1;16175;bestätigt;Rahmen + ANUPQ
+10;B1;4,2,1,1,1,1;8832;bestätigt;Rahmen + ANUPQ
+10;B1;5,1,1,1,1,1;91;bestätigt;Rahmen + Ketten
+10;B1;2,2,2,1,1,1,1;1013;bestätigt;Rahmen + ANUPQ
+10;B1;2,3,1,1,1,1,1;156;bestätigt;Rahmen + ANUPQ
+10;B1;3,2,1,1,1,1,1;865;bestätigt;Rahmen + ANUPQ
+10;B1;4,1,1,1,1,1,1;62;bestätigt;Rahmen + ANUPQ + Ketten
+10;B1;2,2,1,1,1,1,1,1;106;bestätigt;Rahmen + ANUPQ
+10;B1;3,1,1,1,1,1,1,1;33;bestätigt;Rahmen + ANUPQ + Ketten
+10;B1;2,1,1,1,1,1,1,1,1;11;bestätigt;Rahmen + ANUPQ + Ketten
+10;B1;1,1,1,1,1,1,1,1,1,1;1;bestätigt;Rahmen + zyklisch + Ketten (Kontrolle Klasse 10)
+11;B1;2,2,3,4;14;bestätigt;Rahmen + M1 Klasse 4
+11;B1;2,3,3,3;4006;bestätigt;Rahmen + M1 Klasse 4
+11;B1;2,3,4,2;6966;bestätigt;Rahmen + M1 Klasse 4
+11;B1;2,3,5,1;143;bestätigt;Rahmen + M1 Klasse 4
+11;B1;3,2,3,3;31368;bestätigt;Rahmen + M1 Klasse 4
+11;B1;3,3,2,3;142598;bestätigt;Rahmen + M1 Klasse 4
+11;B1;3,3,3,2;6707781;bestätigt;Rahmen + M1 Klasse 4
+11;B1;3,3,4,1;2940088;bestätigt;Rahmen + M1 Klasse 4
+11;B1;3,4,2,2;4364794;bestätigt;Rahmen + M1 Klasse 4
+11;B1;3,4,3,1;22953658;bestätigt;Rahmen + M1 Klasse 4
+11;B1;3,5,2,1;8431358;bestätigt;Rahmen + M1 Klasse 4
+11;B1;3,6,1,1;6812;bestätigt;Rahmen + Ketten
+11;B1;4,2,3,2;7277944;bestätigt;Rahmen + M1 Klasse 4
+11;B1;4,3,2,2;48290514;bestätigt;Rahmen + M1 Klasse 4
+11;B1;4,3,3,1;819858710;bestätigt;Rahmen + M1 Klasse 4
+11;B1;4,4,2,1;402803915;bestätigt;Rahmen + M1 Klasse 4
+11;B1;4,5,1,1;66586892;bestätigt;Rahmen + Ketten
+11;B1;5,2,2,2;3309059;bestätigt;Rahmen + M1 Klasse 4
+11;B1;5,2,3,1;1365233674;bestätigt;Rahmen + M1 Klasse 4
+11;B1;5,3,2,1;3828387517;bestätigt;Rahmen + M1 Klasse 4
+11;B1;5,4,1,1;10773450041;bestätigt;Rahmen + Ketten
+11;B1;6,2,2,1;44484522;bestätigt;Rahmen + M1 Klasse 4
+11;B1;6,3,1,1;18993997325;bestätigt;Rahmen + Ketten
+11;B1;7,2,1,1;3164899;bestätigt;Rahmen + Ketten
+11;B1;8,1,1,1;180;bestätigt;Ketten + M1 zyklische Frattinigruppe
+11;B1;2,2,2,2,3;124;bestätigt;Rahmen + ANUPQ
+11;B1;2,2,3,2,2;2776;bestätigt;Rahmen + ANUPQ
+11;B1;2,2,3,3,1;1743;bestätigt;Rahmen + ANUPQ
+11;B1;2,3,2,2,2;9990;bestätigt;Rahmen + ANUPQ
+11;B1;2,3,2,3,1;3736;bestätigt;Rahmen + ANUPQ
+11;B1;2,3,3,1,2;10436;bestätigt;Rahmen + ANUPQ
+11;B1;2,3,3,2,1;36580;bestätigt;Rahmen + ANUPQ
+11;B1;2,3,4,1,1;3896;bestätigt;Rahmen + ANUPQ
+11;B1;3,2,2,2,2;42993;bestätigt;Rahmen + ANUPQ
+11;B1;3,2,3,1,2;48254;bestätigt;Rahmen + ANUPQ
+11;B1;3,2,3,2,1;164337;bestätigt;Rahmen + ANUPQ
+11;B1;3,3,2,1,2;313980;bestätigt;Rahmen + ANUPQ
+11;B1;3,3,2,2,1;1471008;bestätigt;Rahmen + ANUPQ
+11;B1;3,3,3,1,1;3385858;bestätigt;Rahmen + ANUPQ
+11;B1;3,4,2,1,1;3681813;bestätigt;Rahmen + ANUPQ
+11;B1;3,5,1,1,1;79792;bestätigt;Rahmen + Ketten
+11;B1;4,2,2,1,2;211916;bestätigt;Rahmen + ANUPQ
+11;B1;4,2,2,2,1;558552;bestätigt;Rahmen + ANUPQ
+11;B1;4,2,3,1,1;6370050;bestätigt;Rahmen + ANUPQ
+11;B1;4,3,2,1,1;27896588;bestätigt;Rahmen + ANUPQ
+11;B1;4,4,1,1,1;6281556;bestätigt;Rahmen + Ketten
+11;B1;5,2,2,1,1;4609224;bestätigt;Rahmen + ANUPQ
+11;B1;5,3,1,1,1;38086397;bestätigt;Rahmen + Ketten
+11;B1;6,2,1,1,1;380679;bestätigt;Rahmen + Ketten
+11;B1;7,1,1,1,1;150;bestätigt;Rahmen + Ketten + M1 zyklische Frattinigruppe
+11;B1;2,2,2,1,2,2;680;bestätigt;Rahmen + ANUPQ
+11;B1;2,2,2,2,2,1;3289;bestätigt;Rahmen + ANUPQ
+11;B1;2,2,3,1,2,1;2404;bestätigt;Rahmen + ANUPQ
+11;B1;2,2,3,2,1,1;4209;bestätigt;Rahmen + ANUPQ
+11;B1;2,3,2,1,2,1;6076;bestätigt;Rahmen + ANUPQ
+11;B1;2,3,2,2,1,1;11593;bestätigt;Rahmen + ANUPQ
+11;B1;2,3,3,1,1,1;12448;bestätigt;Rahmen + ANUPQ
+11;B1;3,2,2,1,2,1;77072;bestätigt;Rahmen + ANUPQ
+11;B1;3,2,2,2,1,1;68654;bestätigt;Rahmen + ANUPQ
+11;B1;3,2,3,1,1,1;117096;bestätigt;Rahmen + ANUPQ
+11;B1;3,3,2,1,1,1;794268;bestätigt;Rahmen + ANUPQ
+11;B1;3,4,1,1,1,1;71906;bestätigt;Rahmen + ANUPQ
+11;B1;4,2,2,1,1,1;930388;bestätigt;Rahmen + ANUPQ
+11;B1;4,3,1,1,1,1;558389;bestätigt;Rahmen + ANUPQ
+11;B1;5,2,1,1,1,1;54826;bestätigt;Rahmen + ANUPQ
+11;B1;6,1,1,1,1,1;121;bestätigt;Rahmen + Ketten + M1 zyklische Frattinigruppe
+11;B1;2,2,2,1,1,1,2;384;bestätigt;Rahmen + ANUPQ
+11;B1;2,2,2,1,2,1,1;2434;bestätigt;Rahmen + ANUPQ
+11;B1;2,2,2,2,1,1,1;2364;bestätigt;Rahmen + ANUPQ
+11;B1;2,2,3,1,1,1,1;2220;bestätigt;Rahmen + ANUPQ
+11;B1;2,3,2,1,1,1,1;4060;bestätigt;Rahmen + ANUPQ
+11;B1;3,2,2,1,1,1,1;22233;bestätigt;Rahmen + ANUPQ
+11;B1;3,3,1,1,1,1,1;10576;bestätigt;Rahmen + ANUPQ
+11;B1;4,2,1,1,1,1,1;6168;bestätigt;Rahmen + ANUPQ
+11;B1;5,1,1,1,1,1,1;91;bestätigt;Rahmen + Ketten + M1 zyklische Frattinigruppe
+11;B1;2,2,2,1,1,1,1,1;2029;bestätigt;Rahmen + ANUPQ
+11;B1;2,3,1,1,1,1,1,1;178;bestätigt;Rahmen + ANUPQ
+11;B1;3,2,1,1,1,1,1,1;1335;bestätigt;Rahmen + ANUPQ
+11;B1;4,1,1,1,1,1,1,1;62;bestätigt;Rahmen + Ketten + M1 zyklische Frattinigruppe
+11;B1;2,2,1,1,1,1,1,1,1;77;bestätigt;Rahmen + ANUPQ
+11;B1;3,1,1,1,1,1,1,1,1;33;bestätigt;Rahmen + Ketten + M1 zyklische Frattinigruppe
+11;B1;2,1,1,1,1,1,1,1,1,1;11;bestätigt;Rahmen + Ketten + M1 zyklische Frattinigruppe
+11;B1;1,1,1,1,1,1,1,1,1,1,1;1;bestätigt;Rahmen + Ketten + M1 zyklische Frattinigruppe
+10;H0 p=17;10|2;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=17;8,2|0,2;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=17;9,1|1,1;3;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;10|0;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;10|2;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;10|4;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;10|6;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;10|8;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;2,2,2,2,2|0,0,0,0,0;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;2,3,2,1,2|0,1,0,1,0;3;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;2,3,2,2,1|0,1,0,0,1;4;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;2,3,2,3|0,1,0,1;6;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;2,3,3,2|0,1,1,0;11;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;2,3,4,1|0,1,0,1;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;2,3,5|0,1,1;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,1,1,1,1,1,1,1|1,1,1,1,1,1,1,1;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,2,1,1,1,1,1|1,2,1,1,1,1,1;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,2,3,2|1,0,1,0;4;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,2,3,2|1,0,1,2;4;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,3,1,1,1,1|1,1,1,1,1,1;11;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,3,2,1,1|1,1,2,1,1;4;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,3,2,2|1,1,0,0;88;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,3,2,2|1,1,2,0;14;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,3,2,2|1,1,2,2;4;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,3,3,1|1,1,1,1;168;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,3,4|1,1,0;18;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,3,4|1,1,2;30;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,4,1,1,1|1,2,1,1,1;9;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,4,2,1|1,0,0,1;4;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,4,2,1|1,2,0,1;32;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,4,2,1|1,2,2,1;12;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,4,3|1,0,1;28;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,4,3|1,2,1;129;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,4,3|1,2,3;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,5,1,1|1,1,1,1;13;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,5,2|1,1,0;150;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,5,2|1,1,2;14;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;3,6,1|1,2,1;11;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,1,1,1,1,1,1|2,1,1,1,1,1,1;10;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,2,1,1,1,1|2,2,1,1,1,1;98;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,2,2,1,1|2,2,2,1,1;397;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,2,2,2|0,0,0,0;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,2,2,2|2,0,0,0;11;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,2,2,2|2,2,2,2;196;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,2,3,1|2,0,1,1;64;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,2,3,1|2,2,3,1;161;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,3,1,1,1|2,1,1,1,1;131;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,3,1,1,1|2,3,1,1,1;150;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,3,2,1|0,1,0,1;5;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,3,2,1|0,3,0,1;10;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,3,2,1|2,1,0,1;47;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,3,2,1|2,1,2,1;218;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,3,2,1|2,3,2,1;786;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,3,3|0,1,1;43;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,3,3|2,1,1;1638;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,3,3|2,3,3;256;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,4,1,1|2,0,1,1;18;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,4,1,1|2,2,1,1;1170;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,4,1,1|2,4,1,1;22;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,4,2|0,0,0;4;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,4,2|0,0,2;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,4,2|0,2,0;100;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,4,2|0,2,2;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,4,2|0,4,0;9;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,4,2|2,0,0;105;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,4,2|2,0,2;16;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,4,2|2,2,0;793;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,4,2|2,2,2;1321;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,4,2|2,4,2;37;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,5,1|0,1,1;22;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,5,1|0,3,1;9;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,5,1|2,1,1;416;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,5,1|2,3,1;805;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,6|0,0;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,6|0,2;19;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,6|0,4;3;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,6|2,0;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,6|2,2;116;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;4,6|2,4;6;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,1,1,1,1,1|1,1,1,1,1,1;3;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,1,1,1,1,1|3,1,1,1,1,1;18;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,2,1,1,1|1,2,1,1,1;7;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,2,1,1,1|3,2,1,1,1;518;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,2,2,1|3,2,2,1;4247;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,2,3|1,0,1;84;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,2,3|3,0,1;232;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,2,3|3,2,3;2096;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,3,1,1|1,1,1,1;142;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,3,1,1|1,3,1,1;8;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,3,1,1|3,1,1,1;695;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,3,1,1|3,3,1,1;3757;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,3,2|1,1,0;545;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,3,2|1,1,2;38;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,3,2|1,3,0;18;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,3,2|3,1,0;769;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,3,2|3,1,2;1498;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,3,2|3,3,2;14514;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,4,1|1,0,1;70;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,4,1|1,2,1;708;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,4,1|1,4,1;4;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,4,1|3,0,1;98;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,4,1|3,2,1;15537;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,4,1|3,4,1;3922;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,5|1,1;1843;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,5|1,3;622;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,5|1,5;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,5|3,1;318;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,5|3,3;4775;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;5,5|3,5;50;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,1,1,1,1|2,1,1,1,1;15;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,1,1,1,1|4,1,1,1,1;28;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,2,1,1|2,0,1,1;10;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,2,1,1|2,2,1,1;183;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,2,1,1|4,0,1,1;10;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,2,1,1|4,2,1,1;2164;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,2,2|0,0,0;3;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,2,2|2,0,0;101;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,2,2|2,2,2;182;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,2,2|4,0,0;20;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,2,2|4,2,2;11788;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,3,1|0,1,1;8;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,3,1|2,1,1;3390;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,3,1|2,3,1;472;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,3,1|4,1,1;2899;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,3,1|4,3,1;87912;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,4|0,0;15;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,4|0,2;811;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,4|0,4;98;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,4|2,0;2454;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,4|2,2;24666;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,4|2,4;122;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,4|4,0;12;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,4|4,2;11537;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;6,4|4,4;49941;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,1,1,1|1,1,1,1;4;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,1,1,1|3,1,1,1;27;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,1,1,1|5,1,1,1;36;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,2,1|1,0,1;6;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,2,1|1,2,1;23;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,2,1|3,0,1;22;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,2,1|3,2,1;1127;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,2,1|5,0,1;21;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,2,1|5,2,1;9694;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,3|1,1;1420;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,3|1,3;206;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,3|3,1;7580;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,3|3,3;1713;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,3|5,1;314;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;7,3|5,3;199637;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;8,1,1|2,1,1;20;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;8,1,1|4,1,1;42;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;8,1,1|6,1,1;46;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;8,2|0,0;6;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;8,2|0,2;31;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;8,2|2,0;69;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;8,2|2,2;164;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;8,2|4,0;44;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;8,2|4,2;645;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;8,2|6,0;6;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;8,2|6,2;1542;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;9,1|1,1;9;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;9,1|3,1;19;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;9,1|5,1;23;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;9,1|7,1;21;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;10|2;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;10|6;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;4,5,1|0,1,1;11;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;4,6|0,2;4;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;5,1,1,1,1,1|1,1,1,1,1,1;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;5,2,1,1,1|1,2,1,1,1;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;5,3,1,1|1,3,1,1;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;5,4,1|1,0,1;16;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;5,5|1,1;186;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;6,1,1,1,1|2,1,1,1,1;10;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;6,2,1,1|2,2,1,1;79;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;6,2,2|2,2,2;68;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;6,3,1|2,3,1;89;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;6,4|2,0;96;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;6,4|2,4;7;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;7,1,1,1|3,1,1,1;18;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;7,2,1|3,2,1;429;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;7,3|3,3;300;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;8,1,1|4,1,1;28;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;8,2|0,2;8;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;8,2|4,2;244;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;9,1|1,1;5;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;9,1|5,1;15;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;10|1;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;10|4;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;10|7;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;3,6,1|0,0,1;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;4,1,1,1,1,1,1|1,1,1,1,1,1,1;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;4,3,3|1,0,0;12;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;4,4,1,1|1,1,1,1;7;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;4,4,2|1,1,2;3;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;4,6|1,0;6;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;5,1,1,1,1,1|2,1,1,1,1,1;5;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;5,2,1,1,1|2,2,1,1,1;31;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;5,2,2,1|2,2,2,1;64;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;5,2,3|2,2,3;3;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;5,3,1,1|2,3,1,1;22;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;5,3,2|2,0,2;8;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;5,3,2|2,3,2;37;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;5,4,1|2,1,1;116;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;5,5|2,2;46;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;6,1,1,1,1|3,1,1,1,1;9;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;6,2,1,1|3,2,1,1;151;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;6,2,2|3,2,2;277;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;6,3,1|0,0,1;3;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;6,3,1|3,0,1;5;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;6,3,1|3,3,1;381;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;6,4|0,1;29;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;6,4|3,1;152;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;6,4|3,4;15;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;7,1,1,1|1,1,1,1;3;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;7,1,1,1|4,1,1,1;14;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;7,2,1|1,2,1;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;7,2,1|4,2,1;535;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;7,3|1,0;61;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;7,3|1,3;3;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;7,3|4,0;12;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;7,3|4,3;604;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;8,1,1|2,1,1;15;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;8,1,1|5,1,1;18;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;8,2|2,2;23;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;8,2|5,2;151;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;9,1|0,1;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;9,1|3,1;13;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;9,1|6,1;9;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=17;8,1|0,1;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=17;9|1;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;2,3,2,2|0,1,0,0;8;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;2,3,3,1|0,1,1,1;8;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;2,3,4|0,1,0;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,1,1,1,1,1,1|1,1,1,1,1,1,1;12;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,2,1,1,1,1|1,2,1,1,1,1;19;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,2,2,2|1,0,0,0;8;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,2,3,1|1,0,1,1;40;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,3,1,1,1|1,1,1,1,1;52;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,3,2,1|1,1,0,1;44;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,3,2,1|1,1,2,1;180;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,3,3|1,1,1;394;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,4,1,1|1,0,1,1;4;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,4,1,1|1,2,1,1;160;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,4,2|1,0,0;14;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,4,2|1,2,0;148;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,4,2|1,2,2;129;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,5,1|1,1,1;92;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;3,6|1,2;11;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,1,1,1,1,1|2,1,1,1,1,1;92;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,2,1,1,1|2,2,1,1,1;1569;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,2,2,1|2,2,2,1;9244;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,2,3|2,0,1;200;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,2,3|2,2,3;4256;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,3,1,1|2,1,1,1;1518;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,3,1,1|2,3,1,1;7270;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,3,2|0,1,0;42;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,3,2|0,3,0;12;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,3,2|2,1,0;703;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,3,2|2,1,2;5336;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,3,2|2,3,2;20664;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,4,1|0,0,1;6;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,4,1|0,2,1;83;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,4,1|2,0,1;150;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,4,1|2,2,1;20009;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,4,1|2,4,1;3376;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,5|0,1;26;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,5|0,3;36;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,5|2,1;215;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;4,5|2,3;2636;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,1,1,1,1|1,1,1,1,1;24;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,1,1,1,1|3,1,1,1,1;402;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,2,1,1|1,0,1,1;12;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,2,1,1|1,2,1,1;173;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,2,1,1|3,0,1,1;116;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,2,1,1|3,2,1,1;25864;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,2,2|1,0,0;32;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,2,2|3,0,0;65;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,2,2|3,2,2;107508;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,3,1|1,1,1;884;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,3,1|1,3,1;308;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,3,1|3,1,1;24478;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,3,1|3,3,1;938519;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,4|1,0;74;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,4|1,2;2445;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,4|1,4;95;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,4|3,0;34;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,4|3,2;19459;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;5,4|3,4;602749;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;6,1,1,1|2,1,1,1;184;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;6,1,1,1|4,1,1,1;1280;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;6,2,1|2,0,1;83;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;6,2,1|2,2,1;5794;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;6,2,1|4,0,1;537;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;6,2,1|4,2,1;273827;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;6,3|0,1;114;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;6,3|0,3;239;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;6,3|2,1;3221;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;6,3|2,3;9377;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;6,3|4,1;2546;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;6,3|4,3;5787287;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;7,1,1|1,1,1;30;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;7,1,1|3,1,1;692;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;7,1,1|5,1,1;2748;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;7,2|1,0;30;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;7,2|1,2;509;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;7,2|3,0;116;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;7,2|3,2;9913;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;7,2|5,0;38;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;7,2|5,2;96315;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;8,1|0,1;12;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;8,1|2,1;118;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;8,1|4,1;508;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;8,1|6,1;869;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;9|1;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;9|3;4;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;9|5;6;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;9|7;8;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;4,4,1|0,0,1;6;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;4,5|0,1;8;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;5,1,1,1,1|1,1,1,1,1;12;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;5,2,1,1|1,2,1,1;33;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;5,3,1|1,3,1;24;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;5,4|1,0;18;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;6,1,1,1|2,1,1,1;92;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;6,2,1|2,2,1;1439;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;6,3|2,3;1065;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;7,1,1|3,1,1;346;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;7,2|3,2;2495;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;8,1|0,1;6;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;8,1|4,1;248;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;9|1;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;9|5;6;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=7;6,3|0,3;2;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=7;7,1,1|1,1,1;12;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=7;7,2|1,2;27;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=7;8,1|2,1;43;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=7;9|3;4;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H2 p=17;8|0;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H2 p=5;4,4|0,0;3;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H2 p=5;5,1,1,1|1,1,1,1;26;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H2 p=5;5,2,1|1,2,1;44;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H2 p=5;5,3|1,3;17;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H2 p=5;6,1,1|2,1,1;128;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H2 p=5;6,2|2,2;366;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H2 p=5;7,1|3,1;210;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H2 p=5;8|0;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H2 p=5;8|4;11;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=17;SUMME;6;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=3;SUMME;490497;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=5;SUMME;1620;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=7;SUMME;2853;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=17;SUMME;4;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=3;SUMME;7998416;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=5;SUMME;5800;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H1 p=7;SUMME;88;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H2 p=17;SUMME;1;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H2 p=5;SUMME;806;bestätigt;Operatorrahmen Burnside M6 + wirkung
+10;H0 p=11;10|0;1;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=31;10|0;4;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=31;10|5;1;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=31;5,5|0,0;3;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=31;6,1,1,1,1|1,1,1,1,1;1;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=31;7,1,1,1|2,1,1,1;5;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=31;7,2,1|2,2,1;13;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=31;7,3|2,3;1;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=31;8,1,1|3,1,1;9;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=31;8,2|3,2;15;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=31;9,1|4,1;6;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=73;10|1;1;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=127;10|3;1;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=127;8,1,1|1,1,1;1;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=127;9,1|2,1;3;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=11;SUMME;1;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=31;SUMME;58;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=73;SUMME;1;bestätigt;Zerlegung und Burnside M7 + wirkung
+10;H0 p=127;SUMME;5;bestätigt;Zerlegung und Burnside M7 + wirkung

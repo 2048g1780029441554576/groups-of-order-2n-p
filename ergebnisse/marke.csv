@@ -1,0 +1,846 @@
+n;Teil;Profil;Anzahl;Status;Weg
+10;B1;10;1;bestätigt;GL-Transitivität und Burnside für Zielraum 0
+10;B1;4,6;44499;bestätigt;Birkhoff und Rangdifferenz auf Quadriken
+10;B1;5,5;11716190812;bestätigt;Birkhoff und Rangdifferenz auf Quadriken
+10;B1;6,4;3001505441854;bestätigt;Birkhoff und Rangdifferenz auf Quadriken
+10;B1;7,3;90663647373;bestätigt;Birkhoff und Rangdifferenz auf Quadriken
+10;B1;8,2;139541;bestätigt;Birkhoff und Rangdifferenz auf Quadriken
+10;B1;9,1;40;bestätigt;Birkhoff und Rangdifferenz auf Quadriken
+10;B1;2,3,5;1;bestätigt;Wortkollektion über Eltern und Quadrattafeln
+10;B1;3,3,4;83764;bestätigt;Wortkollektion über Eltern und Quadrattafeln
+10;B1;3,4,3;1284041;bestätigt;Wortkollektion über Eltern und Quadrattafeln
+10;B1;3,5,2;712192;bestätigt;Lösungspaare, Spaltenträger und beide Elternrechnungen
+10;B1;3,6,1;787;bestätigt;Affine Oberraumsumme und duale Trägerzerlegung
+10;B1;4,3,3;32865342;bestätigt;Wortkollektion über Eltern und Quadrattafeln
+10;B1;4,4,2;41336561;bestätigt;Lösungspaare, Spaltenträger und beide Elternrechnungen
+10;B1;4,5,1;9641786;bestätigt;Affine Oberraumsumme und duale Trägerzerlegung
+10;B1;5,2,3;69667994;bestätigt;Wortkollektion über Eltern und Quadrattafeln
+10;B1;5,3,2;890210597;bestätigt;Lösungspaare, Spaltenträger und beide Elternrechnungen
+10;B1;5,4,1;10214651276;bestätigt;Affine Oberraumsumme und duale Trägerzerlegung
+10;B1;6,2,2;9602200;bestätigt;Lösungspaare, Spaltenträger und beide Elternrechnungen
+10;B1;6,3,1;18975316145;bestätigt;Affine Oberraumsumme und duale Trägerzerlegung
+10;B1;7,2,1;3161224;bestätigt;Affine Oberraumsumme und duale Trägerzerlegung
+10;B1;8,1,1;180;bestätigt;Zyklische Frattinigruppe und Klasse 3 mit h=1
+11;B1;11;1;bestätigt;GL-Transitivität und Burnside für Zielraum 0
+11;B1;4,7;6078;bestätigt;Birkhoff und Rangdifferenz auf Quadriken
+11;B1;5,6;190083245262;bestätigt;Birkhoff und Rangdifferenz auf Quadriken
+11;B1;6,5;12678394320349044;bestätigt;Birkhoff und Rangdifferenz auf Quadriken
+11;B1;7,4;199677686508446903;bestätigt;Birkhoff und Rangdifferenz auf Quadriken
+11;B1;8,3;92827880247075;bestätigt;Birkhoff und Rangdifferenz auf Quadriken
+11;B1;9,2;593257;bestätigt;Birkhoff und Rangdifferenz auf Quadriken
+11;B1;10,1;45;bestätigt;Birkhoff und Rangdifferenz auf Quadriken
+11;B1;3,3,5;32880;bestätigt;Wortkollektion über Eltern und Quadrattafeln
+11;B1;3,4,4;5920561;bestätigt;Wortkollektion über Eltern und Quadrattafeln
+11;B1;3,5,3;43885793;bestätigt;Wortkollektion über Eltern und Quadrattafeln
+11;B1;3,6,2;1871030;bestätigt;Lösungspaare, Spaltenträger und beide Elternrechnungen
+11;B1;4,3,4;401336364;bestätigt;Wortkollektion über Eltern und Quadrattafeln
+11;B1;4,4,3;1332696420;bestätigt;Wortkollektion über Eltern und Quadrattafeln
+11;B1;4,5,2;602203918;bestätigt;Lösungspaare, Spaltenträger und beide Elternrechnungen
+11;B1;4,6,1;59694150;bestätigt;Affine Oberraumsumme und duale Trägerzerlegung
+11;B1;5,3,3;84286387450;bestätigt;Wortkollektion über Eltern und Quadrattafeln
+11;B1;5,4,2;303989780308;bestätigt;Lösungspaare, Spaltenträger und beide Elternrechnungen
+11;B1;5,5,1;711253862596;bestätigt;Affine Oberraumsumme und duale Trägerzerlegung
+11;B1;6,2,3;37238600034;bestätigt;Wortkollektion über Eltern und Quadrattafeln
+11;B1;6,3,2;918458132233;bestätigt;Lösungspaare, Spaltenträger und beide Elternrechnungen
+11;B1;6,4,1;349088783406830;bestätigt;Affine Oberraumsumme und duale Trägerzerlegung
+11;B1;7,2,2;154900889;bestätigt;Lösungspaare, Spaltenträger und beide Elternrechnungen
+11;B1;7,3,1;19845046103346;bestätigt;Affine Oberraumsumme und duale Trägerzerlegung
+11;B1;8,2,1;25997636;bestätigt;Affine Oberraumsumme und duale Trägerzerlegung
+11;B1;9,1,1;209;bestätigt;Zyklische Frattinigruppe und Klasse 3 mit h=1
+9;B2;3,6;1;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+9;B2;4,5;3491;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+9;B2;5,4;95127;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+9;B2;6,3;2497;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+9;B2;7,2;20;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+9;B2;8,1;1;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+9;B2;2,3,4;19;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B2;3,3,3;30060;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B2;3,4,2;45017;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B2;3,5,1;1945;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B2;4,2,3;36152;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B2;4,3,2;261458;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B2;4,4,1;111882;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B2;5,2,2;34050;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B2;5,3,1;674057;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B2;6,2,1;7110;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B2;7,1,1;21;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B2;2,2,3,2;166;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;2,3,2,2;952;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;2,3,3,1;1304;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;3,2,2,2;2740;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;3,2,3,1;5840;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;3,3,2,1;57149;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;3,4,1,1;8651;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;4,2,2,1;26235;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;4,3,1,1;25731;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;5,2,1,1;2197;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;6,1,1,1;18;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B2;2,2,2,1,2;124;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;2,2,2,2,1;501;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;2,2,3,1,1;220;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;2,3,2,1,1;1948;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;3,2,2,1,1;6486;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;3,3,1,1,1;4639;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;4,2,1,1,1;1207;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;5,1,1,1,1;14;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B2;2,2,2,1,1,1;599;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;2,3,1,1,1,1;226;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;3,2,1,1,1,1;619;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;4,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B2;2,2,1,1,1,1,1;64;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B2;3,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B2;2,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B2;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B3;2,3,4;11;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B3;3,3,3;1305;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B3;3,4,2;723;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B3;3,5,1;6;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B3;4,2,3;290;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B3;4,3,2;2002;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B3;4,4,1;1059;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B3;5,2,2;76;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B3;5,3,1;553;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B3;6,2,1;17;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+9;B3;7,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B3;2,2,3,2;144;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;2,3,2,2;236;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;2,3,3,1;444;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;3,2,2,2;1328;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;3,2,3,1;1290;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;3,3,2,1;6955;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;3,4,1,1;787;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;4,2,2,1;4222;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;4,3,1,1;8143;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;5,2,1,1;1548;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;6,1,1,1;18;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B3;2,2,2,1,2;20;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;2,2,2,2,1;276;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;2,2,3,1,1;148;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;2,3,2,1,1;408;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;3,2,2,1,1;1066;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;3,3,1,1,1;652;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;4,2,1,1,1;453;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;5,1,1,1,1;14;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B3;2,2,2,1,1,1;264;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;2,3,1,1,1,1;18;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;3,2,1,1,1,1;104;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;4,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B3;2,2,1,1,1,1,1;20;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B3;3,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B3;2,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B3;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B4;2,2,3,2;22;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;2,3,2,2;32;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;2,3,3,1;23;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;3,2,2,2;74;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;3,2,3,1;48;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;3,3,2,1;235;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;3,4,1,1;20;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;4,2,2,1;51;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;4,3,1,1;123;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;5,2,1,1;13;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;6,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B4;2,2,2,1,2;0;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;2,2,2,2,1;150;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;2,2,3,1,1;28;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;2,3,2,1,1;108;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;3,2,2,1,1;490;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;3,3,1,1,1;344;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;4,2,1,1,1;366;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;5,1,1,1,1;14;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B4;2,2,2,1,1,1;56;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;2,3,1,1,1,1;18;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;3,2,1,1,1,1;104;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;4,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B4;2,2,1,1,1,1,1;20;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B4;3,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B4;2,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B4;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B5;2,2,2,1,2;0;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B5;2,2,2,2,1;19;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B5;2,2,3,1,1;3;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B5;2,3,2,1,1;11;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B5;3,2,2,1,1;26;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B5;3,3,1,1,1;20;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B5;4,2,1,1,1;10;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B5;5,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B5;2,2,2,1,1,1;42;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B5;2,3,1,1,1,1;12;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B5;3,2,1,1,1,1;76;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B5;4,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B5;2,2,1,1,1,1,1;20;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B5;3,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B5;2,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B5;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B6;2,2,2,1,1,1;8;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B6;2,3,1,1,1,1;1;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B6;3,2,1,1,1,1;6;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B6;4,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B6;2,2,1,1,1,1,1;14;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B6;3,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B6;2,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B6;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B7;2,2,1,1,1,1,1;3;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+9;B7;3,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B7;2,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B7;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B8;2,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B8;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+9;B9;1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B2;4,6;3491;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+10;B2;5,5;11296333;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+10;B2;6,4;22491781;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+10;B2;7,3;10269;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+10;B2;8,2;24;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+10;B2;9,1;1;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+10;B2;2,3,5;1;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B2;3,3,4;47024;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B2;3,4,3;646615;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B2;3,5,2;383906;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B2;3,6,1;787;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B2;4,3,3;6246704;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B2;4,4,2;5577831;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B2;4,5,1;641195;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B2;5,2,3;3984484;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B2;5,3,2;34463540;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B2;5,4,1;178472735;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B2;6,2,2;258352;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B2;6,3,1;157142545;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B2;7,2,1;29485;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B2;8,1,1;25;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B2;2,2,3,3;98;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;2,3,2,3;272;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;2,3,3,2;4944;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;2,3,4,1;890;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;3,2,3,2;14908;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;3,3,2,2;170036;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;3,3,3,1;541932;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;3,4,2,1;598255;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;3,5,1,1;15714;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;4,2,2,2;35916;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;4,2,3,1;478316;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;4,3,2,1;2694665;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;4,4,1,1;489969;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;5,2,2,1;258088;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;5,3,1,1;817449;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;6,2,1,1;8114;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;7,1,1,1;21;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B2;2,2,2,2,2;479;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;2,2,3,1,2;256;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;2,2,3,2,1;1152;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;2,3,2,1,2;2176;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;2,3,2,2,1;7174;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;2,3,3,1,1;6296;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;3,2,2,1,2;4420;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;3,2,2,2,1;13845;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;3,2,3,1,1;21396;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;3,3,2,1,1;192684;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;3,4,1,1,1;24242;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;4,2,2,1,1;102836;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;4,3,1,1,1;62201;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;5,2,1,1,1;3279;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;6,1,1,1,1;18;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B2;2,2,2,1,2,1;768;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;2,2,2,2,1,1;1307;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;2,2,3,1,1,1;606;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;2,3,2,1,1,1;4008;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;3,2,2,1,1,1;16130;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;3,3,1,1,1,1;9829;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;4,2,1,1,1,1;2255;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;5,1,1,1,1,1;14;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B2;2,2,2,1,1,1,1;951;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;2,3,1,1,1,1,1;222;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;3,2,1,1,1,1,1;363;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;4,1,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B2;2,2,1,1,1,1,1,1;86;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B2;3,1,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B2;2,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B2;1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B3;2,3,5;1;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B3;3,3,4;2786;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B3;3,4,3;11463;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B3;3,5,2;1031;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B3;3,6,1;1;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B3;4,3,3;31822;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B3;4,4,2;34367;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B3;4,5,1;3491;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B3;5,2,3;1612;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B3;5,3,2;15525;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B3;5,4,1;95127;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B3;6,2,2;102;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B3;6,3,1;2497;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B3;7,2,1;20;bestätigt;PC-Rahmen und affine Gleichungen auf Q/E
+10;B3;8,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B3;2,2,3,3;92;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;2,3,2,3;0;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;2,3,3,2;1796;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;2,3,4,1;506;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;3,2,3,2;7124;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;3,3,2,2;26846;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;3,3,3,1;53956;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;3,4,2,1;43426;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;3,5,1,1;1043;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;4,2,2,2;16468;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;4,2,3,1;42588;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;4,3,2,1;247962;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;4,4,1,1;79501;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;5,2,2,1;33128;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;5,3,1,1;658995;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;6,2,1,1;7018;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;7,1,1,1;21;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B3;2,2,2,2,2;228;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;2,2,3,1,2;176;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;2,2,3,2,1;988;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;2,3,2,1,2;272;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;2,3,2,2,1;1480;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;2,3,3,1,1;2072;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;3,2,2,1,2;408;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;3,2,2,2,1;6752;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;3,2,3,1,1;3948;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;3,3,2,1,1;16481;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;3,4,1,1,1;2021;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;4,2,2,1,1;6073;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;4,3,1,1,1;11749;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;5,2,1,1,1;1755;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;6,1,1,1,1;18;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B3;2,2,2,1,2,1;224;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;2,2,2,2,1,1;726;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;2,2,3,1,1,1;436;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;2,3,2,1,1,1;744;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;3,2,2,1,1,1;2018;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;3,3,1,1,1,1;652;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;4,2,1,1,1,1;453;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;5,1,1,1,1,1;14;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B3;2,2,2,1,1,1,1;488;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;2,3,1,1,1,1,1;18;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;3,2,1,1,1,1,1;104;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;4,1,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B3;2,2,1,1,1,1,1,1;20;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B3;3,1,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B3;2,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B3;1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B4;2,2,3,3;26;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;2,3,2,3;0;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;2,3,3,2;190;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;2,3,4,1;11;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;3,2,3,2;333;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;3,3,2,2;875;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;3,3,3,1;1305;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;3,4,2,1;723;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;3,5,1,1;6;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;4,2,2,2;164;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;4,2,3,1;290;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;4,3,2,1;2002;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;4,4,1,1;1059;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;5,2,2,1;76;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;5,3,1,1;553;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;6,2,1,1;17;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;7,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B4;2,2,2,2,2;180;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;2,2,3,1,2;0;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;2,2,3,2,1;238;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;2,3,2,1,2;0;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;2,3,2,2,1;456;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;2,3,3,1,1;278;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;3,2,2,1,2;0;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;3,2,2,2,1;1788;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;3,2,3,1,1;957;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;3,3,2,1,1;6126;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;3,4,1,1,1;787;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;4,2,2,1,1;4070;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;4,3,1,1,1;8143;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;5,2,1,1,1;1548;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;6,1,1,1,1;18;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B4;2,2,2,1,2,1;0;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;2,2,2,2,1,1;372;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;2,2,3,1,1,1;28;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;2,3,2,1,1,1;208;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;3,2,2,1,1,1;644;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;3,3,1,1,1,1;652;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;4,2,1,1,1,1;453;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;5,1,1,1,1,1;14;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B4;2,2,2,1,1,1,1;68;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;2,3,1,1,1,1,1;18;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;3,2,1,1,1,1,1;104;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;4,1,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B4;2,2,1,1,1,1,1,1;20;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B4;3,1,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B4;2,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B4;1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B5;2,2,2,2,2;50;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;2,2,3,1,2;0;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;2,2,3,2,1;22;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;2,3,2,1,2;0;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;2,3,2,2,1;32;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;2,3,3,1,1;23;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;3,2,2,1,2;0;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;3,2,2,2,1;74;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;3,2,3,1,1;48;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;3,3,2,1,1;235;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;3,4,1,1,1;20;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;4,2,2,1,1;51;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;4,3,1,1,1;123;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;5,2,1,1,1;13;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;6,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B5;2,2,2,1,2,1;0;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;2,2,2,2,1,1;108;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;2,2,3,1,1,1;28;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;2,3,2,1,1,1;108;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;3,2,2,1,1,1;490;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;3,3,1,1,1,1;344;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;4,2,1,1,1,1;366;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;5,1,1,1,1,1;14;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B5;2,2,2,1,1,1,1;56;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;2,3,1,1,1,1,1;18;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;3,2,1,1,1,1,1;104;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;4,1,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B5;2,2,1,1,1,1,1,1;20;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B5;3,1,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B5;2,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B5;1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B6;2,2,2,1,2,1;0;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B6;2,2,2,2,1,1;19;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B6;2,2,3,1,1,1;3;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B6;2,3,2,1,1,1;11;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B6;3,2,2,1,1,1;26;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B6;3,3,1,1,1,1;20;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B6;4,2,1,1,1,1;10;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B6;5,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B6;2,2,2,1,1,1,1;42;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B6;2,3,1,1,1,1,1;12;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B6;3,2,1,1,1,1,1;76;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B6;4,1,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B6;2,2,1,1,1,1,1,1;20;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B6;3,1,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B6;2,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B6;1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B7;2,2,2,1,1,1,1;8;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B7;2,3,1,1,1,1,1;1;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B7;3,2,1,1,1,1,1;6;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B7;4,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B7;2,2,1,1,1,1,1,1;14;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B7;3,1,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B7;2,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B7;1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B8;2,2,1,1,1,1,1,1;3;bestätigt;PC-Rahmen und ANUPQ auf Untergruppen und Epimorphismen
+10;B8;3,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B8;2,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B8;1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B9;2,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B9;1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+10;B10;1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B2;4,7;1059;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+11;B2;5,6;366945564;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+11;B2;6,5;187709762028;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+11;B2;7,4;11360314376;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+11;B2;8,3;43072;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+11;B2;9,2;27;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+11;B2;10,1;1;bestätigt;Birkhoff und Rangdifferenz im Quotienten nach λ²
+11;B2;3,3,5;19664;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B2;3,4,4;3448916;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B2;3,5,3;26438409;bestätigt;Affine Gleichungen auf Q/E, duale Fixpunktformel und Birkhoff
+11;B2;3,6,2;1871030;bestätigt;Affine Gleichungen auf Q/E, duale Fixpunktformel und Birkhoff
+11;B2;4,3,4;110037284;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B2;4,4,3;340809867;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B2;4,5,2;79003281;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B2;4,6,1;4401203;bestätigt;Kubische Gleichungen mit normierter Marke und Quadrattafel mit freien Ziffern
+11;B2;5,3,3;4681002266;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B2;5,4,2;11177555756;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B2;5,5,1;12747568786;bestätigt;Kubische Gleichungen mit normierter Marke und Quadrattafel mit freien Ziffern
+11;B2;6,2,3;941840052;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B2;6,3,2;15569243626;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B2;6,4,1;2820193602479;bestätigt;Kubische Gleichungen mit normierter Marke und Quadrattafel mit freien Ziffern
+11;B2;7,2,2;1955260;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B2;7,3,1;79509174476;bestätigt;Kubische Gleichungen mit normierter Marke und Quadrattafel mit freien Ziffern
+11;B2;8,2,1;125523;bestätigt;Kubische Gleichungen mit normierter Marke und Quadrattafel mit freien Ziffern
+11;B2;9,1,1;28;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B2;2,2,3,4;12;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;2,3,3,3;4896;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;2,3,4,2;8760;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;2,3,5,1;143;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;3,2,3,3;14824;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;3,3,2,3;102368;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;3,3,3,2;3999876;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;3,3,4,1;1780856;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;3,4,2,2;2640498;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;3,4,3,1;14176149;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;3,5,2,1;5526515;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;3,6,1,1;7558;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;4,2,3,2;1297420;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;4,3,2,2;17047040;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;4,3,3,1;272709002;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern und quadratischer Auswertung
+11;B2;4,4,2,1;102338382;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern und quadratischer Auswertung
+11;B2;4,5,1,1;6787428;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern und quadratischer Auswertung
+11;B2;5,2,2,2;388532;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;5,2,3,1;89907496;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern und quadratischer Auswertung
+11;B2;5,3,2,1;255330962;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern und quadratischer Auswertung
+11;B2;5,4,1,1;216372908;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern und quadratischer Auswertung
+11;B2;6,2,2,1;2332856;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern und quadratischer Auswertung
+11;B2;6,3,1,1;158630832;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;7,2,1,1;31296;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B2;8,1,1,1;25;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B2;2,2,2,2,3;88;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,2,3,2,2;2180;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,2,3,3,1;1438;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,3,2,2,2;16916;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,3,2,3,1;5368;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,3,3,1,2;16652;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,3,3,2,1;56296;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,3,4,1,1;5668;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,2,2,2,2;24880;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,2,3,1,2;29004;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,2,3,2,1;97692;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,3,2,1,2;211352;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,3,2,2,1;1133870;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,3,3,1,1;2419520;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,4,2,1,1;2404253;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,5,1,1,1;58143;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;4,2,2,1,2;81120;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;4,2,2,2,1;235824;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;4,2,3,1,1;2792368;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;4,3,2,1,1;12585224;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;4,4,1,1,1;1487919;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;5,2,2,1,1;1715304;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;5,3,1,1,1;1358976;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;6,2,1,1,1;9917;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;7,1,1,1,1;21;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B2;2,2,2,1,2,2;592;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,2,2,2,2,1;2804;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,2,3,1,2,1;1848;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,2,3,2,1,1;3482;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,3,2,1,2,1;9376;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,3,2,2,1,1;19574;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,3,3,1,1,1;18860;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,2,2,1,2,1;48096;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,2,2,2,1,1;43145;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,2,3,1,1,1;71144;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,3,2,1,1,1;561344;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,4,1,1,1,1;53744;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;4,2,2,1,1,1;309954;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;4,3,1,1,1,1;153537;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;5,2,1,1,1,1;5759;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;6,1,1,1,1,1;18;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B2;2,2,2,1,1,1,2;296;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,2,2,1,2,1,1;2352;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,2,2,2,1,1,1;2378;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,2,3,1,1,1,1;2060;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,3,2,1,1,1,1;6626;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,2,2,1,1,1,1;15318;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,3,1,1,1,1,1;6067;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;4,2,1,1,1,1,1;1207;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;5,1,1,1,1,1,1;14;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B2;2,2,2,1,1,1,1,1;1951;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;2,3,1,1,1,1,1,1;266;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,2,1,1,1,1,1,1;619;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;4,1,1,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B2;2,2,1,1,1,1,1,1,1;64;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B2;3,1,1,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B2;2,1,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B2;1,1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B3;3,3,5;1768;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B3;3,4,4;79348;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B3;3,5,3;97781;bestätigt;Affine Gleichungen auf Q/E, duale Fixpunktformel und Birkhoff
+11;B3;3,6,2;411;bestätigt;Affine Gleichungen auf Q/E, duale Fixpunktformel und Birkhoff
+11;B3;4,3,4;446172;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B3;4,4,3;1015287;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B3;4,5,2;282169;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B3;4,6,1;3491;bestätigt;Faserprodukt, Birkhoff und Rangdifferenz auf der Vorstufe
+11;B3;5,3,3;1314072;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B3;5,4,2;5086673;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B3;5,5,1;11296333;bestätigt;Faserprodukt, Birkhoff und Rangdifferenz auf der Vorstufe
+11;B3;6,2,3;7524;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B3;6,3,2;119839;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B3;6,4,1;22491781;bestätigt;Faserprodukt, Birkhoff und Rangdifferenz auf der Vorstufe
+11;B3;7,2,2;127;bestätigt;Affine Gleichungen auf Q/E, PC-Rahmen mit freien Ziffern
+11;B3;7,3,1;10269;bestätigt;Faserprodukt, Birkhoff und Rangdifferenz auf der Vorstufe
+11;B3;8,2,1;24;bestätigt;Faserprodukt, Birkhoff und Rangdifferenz auf der Vorstufe
+11;B3;9,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B3;2,2,3,4;12;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B3;2,3,3,3;1688;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B3;2,3,4,2;4968;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B3;2,3,5,1;143;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B3;3,2,3,3;11616;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B3;3,3,2,3;0;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B3;3,3,3,2;564648;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B3;3,3,4,1;175720;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B3;3,4,2,2;267406;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B3;3,4,3,1;880335;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B3;3,5,2,1;306856;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B3;3,6,1,1;412;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, Baer-Differenz
+11;B3;4,2,3,2;466104;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B3;4,3,2,2;1463424;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B3;4,3,3,1;6824516;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern und quadratischer Auswertung
+11;B3;4,4,2,1;4991210;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern und quadratischer Auswertung
+11;B3;4,5,1,1;372822;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern und quadratischer Auswertung, Baer-Differenz
+11;B3;5,2,2,2;170808;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern
+11;B3;5,2,3,1;4045368;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern und quadratischer Auswertung
+11;B3;5,3,2,1;33315282;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern und quadratischer Auswertung
+11;B3;5,4,1,1;173412183;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern und quadratischer Auswertung, Baer-Differenz
+11;B3;6,2,2,1;252458;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern und quadratischer Auswertung
+11;B3;6,3,1,1;157024289;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, Baer-Differenz
+11;B3;7,2,1,1;29369;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, Baer-Differenz
+11;B3;8,1,1,1;25;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B3;2,2,2,2,3;24;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,2,3,2,2;1892;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,2,3,3,1;1388;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,3,2,2,2;2380;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,3,2,3,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,3,3,1,2;4176;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,3,3,2,1;18200;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,3,4,1,1;3204;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,2,2,2,2;8576;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,2,3,1,2;6816;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,2,3,2,1;48014;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,3,2,1,2;10796;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,3,2,2,1;162994;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,3,3,1,1;197812;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,4,2,1,1;122510;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,5,1,1,1;2520;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;4,2,2,1,2;2728;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;4,2,2,2,1;104094;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;4,2,3,1,1;87992;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;4,3,2,1,1;415979;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;4,4,1,1,1;175691;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;5,2,2,1,1;38844;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;5,3,1,1,1;697088;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;6,2,1,1,1;7499;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;7,1,1,1,1;21;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B3;2,2,2,1,2,2;272;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,2,2,2,2,1;1282;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,2,3,1,2,1;1472;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,2,3,2,1,1;3016;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,3,2,1,2,1;1984;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,3,2,2,1,1;3812;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,3,3,1,1,1;5424;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,2,2,1,2,1;8320;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,2,2,2,1,1;20792;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,2,3,1,1,1;12676;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,3,2,1,1,1;33803;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,4,1,1,1,1;2021;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;4,2,2,1,1,1;9425;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;4,3,1,1,1,1;11749;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;5,2,1,1,1,1;1755;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;6,1,1,1,1,1;18;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B3;2,2,2,1,1,1,2;120;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,2,2,1,2,1,1;1056;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,2,2,2,1,1,1;1482;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,2,3,1,1,1,1;1580;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,3,2,1,1,1,1;1544;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,2,2,1,1,1,1;4370;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,3,1,1,1,1,1;652;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;4,2,1,1,1,1,1;453;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;5,1,1,1,1,1,1;14;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B3;2,2,2,1,1,1,1,1;1124;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;2,3,1,1,1,1,1,1;18;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,2,1,1,1,1,1,1;104;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;4,1,1,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B3;2,2,1,1,1,1,1,1,1;20;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ
+11;B3;3,1,1,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B3;2,1,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B3;1,1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B4;2,2,3,4;6;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen
+11;B4;2,3,3,3;288;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen
+11;B4;2,3,4,2;262;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen
+11;B4;2,3,5,1;1;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen, Faserprodukt
+11;B4;3,2,3,3;648;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen
+11;B4;3,3,2,3;0;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen
+11;B4;3,3,3,2;13190;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen
+11;B4;3,3,4,1;2786;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen, Faserprodukt
+11;B4;3,4,2,2;3854;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen
+11;B4;3,4,3,1;11463;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen, Faserprodukt
+11;B4;3,5,2,1;1031;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen, Faserprodukt
+11;B4;3,6,1,1;1;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen, Faserprodukt
+11;B4;4,2,3,2;3218;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen
+11;B4;4,3,2,2;7869;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen
+11;B4;4,3,3,1;31822;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, zyklische Kernerweiterungen, Faserprodukt
+11;B4;4,4,2,1;34367;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, zyklische Kernerweiterungen, Faserprodukt
+11;B4;4,5,1,1;3491;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, zyklische Kernerweiterungen, Faserprodukt
+11;B4;5,2,2,2;265;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen
+11;B4;5,2,3,1;1612;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, zyklische Kernerweiterungen, Faserprodukt
+11;B4;5,3,2,1;15525;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, zyklische Kernerweiterungen, Faserprodukt
+11;B4;5,4,1,1;95127;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, zyklische Kernerweiterungen, Faserprodukt
+11;B4;6,2,2,1;102;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, zyklische Kernerweiterungen, Faserprodukt
+11;B4;6,3,1,1;2497;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen, Faserprodukt
+11;B4;7,2,1,1;20;bestätigt;Vier-Schicht-Kollektor mit normierter Marke, PC-Rahmen mit freien Ziffern, zyklische Kernerweiterungen, Faserprodukt
+11;B4;8,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B4;2,2,2,2,3;24;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,2,3,2,2;496;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,2,3,3,1;514;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,3,2,2,2;1128;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,3,2,3,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,3,3,1,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,3,3,2,1;3152;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,3,4,1,1;284;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,2,2,2,2;5208;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,2,3,1,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,2,3,2,1;9140;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,3,2,1,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,3,2,2,1;33350;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,3,3,1,1;41112;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,4,2,1,1;39698;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,5,1,1,1;1043;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;4,2,2,1,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;4,2,2,2,1;17764;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;4,2,3,1,1;39370;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;4,3,2,1,1;240319;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;4,4,1,1,1;79501;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;5,2,2,1,1;32877;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;5,3,1,1,1;658995;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;6,2,1,1,1;7018;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;7,1,1,1,1;21;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B4;2,2,2,1,2,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,2,2,2,2,1;1032;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,2,3,1,2,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,2,3,2,1,1;696;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,3,2,1,2,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,3,2,2,1,1;1280;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,3,3,1,1,1;616;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,2,2,1,2,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,2,2,2,1,1;3532;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,2,3,1,1,1;1284;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,3,2,1,1,1;10373;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,4,1,1,1,1;2021;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;4,2,2,1,1,1;4921;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;4,3,1,1,1,1;11749;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;5,2,1,1,1,1;1755;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;6,1,1,1,1,1;18;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B4;2,2,2,1,1,1,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,2,2,1,2,1,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,2,2,2,1,1,1;676;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,2,3,1,1,1,1;28;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,3,2,1,1,1,1;224;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,2,2,1,1,1,1;700;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,3,1,1,1,1,1;652;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;4,2,1,1,1,1,1;453;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;5,1,1,1,1,1,1;14;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B4;2,2,2,1,1,1,1,1;68;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;2,3,1,1,1,1,1,1;18;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,2,1,1,1,1,1,1;104;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;4,1,1,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B4;2,2,1,1,1,1,1,1,1;20;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B4;3,1,1,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B4;2,1,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B4;1,1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B5;2,2,2,2,3;6;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,2,3,2,2;60;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,2,3,3,1;26;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;2,3,2,2,2;112;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,3,2,3,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;2,3,3,1,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,3,3,2,1;190;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;2,3,4,1,1;11;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;3,2,2,2,2;232;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;3,2,3,1,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;3,2,3,2,1;333;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;3,3,2,1,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;3,3,2,2,1;875;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;3,3,3,1,1;1305;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;3,4,2,1,1;723;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;3,5,1,1,1;6;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;4,2,2,1,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;4,2,2,2,1;164;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;4,2,3,1,1;290;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;4,3,2,1,1;2002;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;4,4,1,1,1;1059;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;5,2,2,1,1;76;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;5,3,1,1,1;553;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;6,2,1,1,1;17;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B5;7,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B5;2,2,2,1,2,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,2,2,2,2,1;426;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,2,3,1,2,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,2,3,2,1,1;178;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,3,2,1,2,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,3,2,2,1,1;352;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,3,3,1,1,1;278;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;3,2,2,1,2,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;3,2,2,2,1,1;1568;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;3,2,3,1,1,1;957;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;3,3,2,1,1,1;6126;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;3,4,1,1,1,1;787;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;4,2,2,1,1,1;4070;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;4,3,1,1,1,1;8143;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;5,2,1,1,1,1;1548;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;6,1,1,1,1,1;18;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B5;2,2,2,1,1,1,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,2,2,1,2,1,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,2,2,2,1,1,1;148;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,2,3,1,1,1,1;28;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,3,2,1,1,1,1;208;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;3,2,2,1,1,1,1;644;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;3,3,1,1,1,1,1;652;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;4,2,1,1,1,1,1;453;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;5,1,1,1,1,1,1;14;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B5;2,2,2,1,1,1,1,1;68;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;2,3,1,1,1,1,1,1;18;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;3,2,1,1,1,1,1,1;104;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;4,1,1,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B5;2,2,1,1,1,1,1,1,1;20;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B5;3,1,1,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B5;2,1,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B5;1,1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B6;2,2,2,1,2,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B6;2,2,2,2,2,1;50;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B6;2,2,3,1,2,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B6;2,2,3,2,1,1;22;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B6;2,3,2,1,2,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B6;2,3,2,2,1,1;32;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B6;2,3,3,1,1,1;23;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B6;3,2,2,1,2,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B6;3,2,2,2,1,1;74;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B6;3,2,3,1,1,1;48;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B6;3,3,2,1,1,1;235;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B6;3,4,1,1,1,1;20;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B6;4,2,2,1,1,1;51;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B6;4,3,1,1,1,1;123;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B6;5,2,1,1,1,1;13;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B6;6,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B6;2,2,2,1,1,1,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B6;2,2,2,1,2,1,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B6;2,2,2,2,1,1,1;108;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B6;2,2,3,1,1,1,1;28;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B6;2,3,2,1,1,1,1;108;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B6;3,2,2,1,1,1,1;490;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B6;3,3,1,1,1,1,1;344;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B6;4,2,1,1,1,1,1;366;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B6;5,1,1,1,1,1,1;14;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B6;2,2,2,1,1,1,1,1;56;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B6;2,3,1,1,1,1,1,1;18;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B6;3,2,1,1,1,1,1,1;104;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B6;4,1,1,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B6;2,2,1,1,1,1,1,1,1;20;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B6;3,1,1,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B6;2,1,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B6;1,1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B7;2,2,2,1,1,1,2;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B7;2,2,2,1,2,1,1;0;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B7;2,2,2,2,1,1,1;19;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B7;2,2,3,1,1,1,1;3;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B7;2,3,2,1,1,1,1;11;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B7;3,2,2,1,1,1,1;26;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B7;3,3,1,1,1,1,1;20;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B7;4,2,1,1,1,1,1;10;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B7;5,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B7;2,2,2,1,1,1,1,1;42;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B7;2,3,1,1,1,1,1,1;12;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B7;3,2,1,1,1,1,1,1;76;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B7;4,1,1,1,1,1,1,1;11;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B7;2,2,1,1,1,1,1,1,1;20;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B7;3,1,1,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B7;2,1,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B7;1,1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B8;2,2,2,1,1,1,1,1;8;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B8;2,3,1,1,1,1,1,1;1;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B8;3,2,1,1,1,1,1,1;6;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B8;4,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B8;2,2,1,1,1,1,1,1,1;14;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen
+11;B8;3,1,1,1,1,1,1,1,1;7;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B8;2,1,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B8;1,1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B9;2,2,1,1,1,1,1,1,1;3;bestätigt;PC-Rahmen mit normierter Marke, ANUPQ, zyklische Kernerweiterungen, Faserprodukt
+11;B9;3,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B9;2,1,1,1,1,1,1,1,1,1;4;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B9;1,1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B10;2,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B10;1,1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
+11;B11;1,1,1,1,1,1,1,1,1,1,1;1;bestätigt;Zyklische Frattinigruppe, Burnside und Rangklassifikation
