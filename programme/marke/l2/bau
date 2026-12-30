@@ -1,0 +1,9 @@
+#!/bin/bash
+set -euo pipefail
+: "${OMP_NUM_THREADS:?über rechne starten}"
+p=programme/marke/l2
+g++ -std=c++20 -O3 -march=native -Wall -Wextra -fopenmp "$p/rang.cpp" -o "$p/rang"
+if [[ ${1:-} == audit ]]; then
+    g++ -std=c++20 -O2 -march=native -Wall -Wextra -fopenmp -DAUDIT \
+        -fsanitize=undefined,bounds -fno-sanitize-recover=all "$p/rang.cpp" -o "$p/audit"
+fi

@@ -1,0 +1,38 @@
+#!/bin/bash
+# Aufruf in der Projektwurzel, schreibt die CSV nur mit --export.
+set -euo pipefail
+if [[ $# == 0 ]]; then set -- --check; fi
+[[ $# == 1 && ( $1 == --export || $1 == --check ) ]] || exit 2
+unset PYTHONOPTIMIZE
+p=programme/marke/l2
+d=daten/marke/l2
+mkdir -p "$d"
+./rechne 1 1 /usr/bin/time -f '%U %S %e %M' -o "$d/module.zeit" python3 -B "$p/moduleingabe.py" >"$d/module.log"
+./rechne 1 2 /usr/bin/time -f '%U %S %e %M' -o "$d/bau.zeit" bash "$p/bau" audit
+lauf(){
+    local code=$1 threads=$2 label=$3 lo=$4 hi=$5 prime=$6
+    ./rechne "$threads" 2 /usr/bin/time -f '%U %S %e %M' -o "$d/$label.zeit" \
+        "$p/$code" "$lo" "$hi" "$prime" test >"$d/$label.txt"
+    ./rechne 1 1 python3 -B "$p/vergleich.py" "$label.txt" "$lo" "$hi" "$prime" >"$d/$label.log"
+    head -1 "$d/$label.log"
+}
+stufe(){
+    local name=$1 shiftname=$2
+    shift 2
+    lauf rang 3 "$name" "$@" &
+    local pid=$!
+    lauf audit 2 "$shiftname" "$@"
+    wait "$pid"
+    # Gleiche Massen, gleiche Zähler und Nenner bereits je Modulpaar.
+    ./rechne 1 1 python3 -B - "$d/$name.txt" "$d/$shiftname.txt" <<'PY'
+import sys
+with open(sys.argv[1]) as f, open(sys.argv[2]) as g:
+    for left, right in zip(f, g, strict=True):
+        assert left.split()[:11] == right.split()[:11], (left, right)
+PY
+}
+stufe pilot pilot_a 3 8 0
+stufe eich9 audit9 3 9 0
+stufe neu10 audit10 10 10 3
+./rechne 1 1 python3 -B "$p/vergleich.py" neu10.txt 10 10 3 "$@" >"$d/ausgabe.log"
+tail -n 7 "$d/ausgabe.log"
