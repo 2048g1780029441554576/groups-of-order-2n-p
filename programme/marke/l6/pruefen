@@ -1,0 +1,73 @@
+#!/bin/bash
+# Aus der Projektwurzel mit bash aufrufen. Eigene Daten und Messungen bleiben getrennt von Weg A.
+set -euo pipefail
+export PYTHONOPTIMIZE=0
+P=programme/marke/l6
+D=daten/marke/l6
+A=$D/test/programme/wirkung
+GAP=$HOME/.local/share/gruppen-lean/ketten/gap/gaprun
+case ${1:-} in ""|--alle) ;; *) echo "Aufruf: bash $P/pruefen [--alle]" >&2; exit 2;; esac
+W=$(mktemp -d "$D/wiederholung.XXXXXXXX")
+echo "Messungen in $W"
+lauf(){
+    local ram=$1 name=$2
+    shift 2
+    ./rechne 1 "$ram" /usr/bin/time -f '%U %S %e %M' -o "$W/$name.zeit" "$@" > "$W/$name.txt"
+}
+for f in klasse2_hj.py teile11.py zusammen11.py lauf11.sh; do
+    cmp "programme/wirkung/$f" "$A/$f"
+done
+cmp ergebnisse/wirkung.csv "$D/test/ergebnisse/wirkung.csv"
+# Das Prüfverzeichnis enthält die getrennten Tabellen und Kopien vom Lesestand.
+if [[ ${1:-} == --alle ]]; then
+    lauf 1 nummernquelle python3 -B "$P/nummern.py"
+    lauf 1 elternquelle python3 -B "$P/eltern.py" bau
+    bau(){
+        lauf 2 "bau_$1" g++ -O2 -march=native -std=c++20 -fopenmp -o "$P/$1" "$2"
+    }
+    bau wirkung11 programme/wirkung/wirkung11.cpp & b1=$!
+    bau nummern "$D/nummern.cpp" & b2=$!
+    bau eltern "$D/eltern.cpp" & b3=$!
+    wait "$b1"; wait "$b2"; wait "$b3"
+    katalog(){
+        lauf 1 "$1" env UNTEN="$2" OBEN="$3" "$GAP" -q -A -T "$P/klein.g" </dev/null 2>"$W/$1.err"
+        cmp "$W/$1.txt" "$D/$1.txt"
+    }
+    katalog probe 1 5
+    katalog klein6 6 6 & k6=$!
+    katalog klein7 7 7 & k7=$!
+    wait "$k6"; wait "$k7"
+    echo "Vollständiger Katalog ist reproduziert"
+fi
+lauf 1 aktion python3 -B "$P/aktion.py"
+cmp "$D/aktion.log" "$W/aktion.txt"
+lauf 1 klassenprobe python3 -B "$P/klassen.py" 5
+lauf 1 klassen python3 -B "$P/klassen.py" 8 & kg=$!
+lauf 2 abgleich python3 -B "$P/abgleich.py"
+cmp "$D/abgleich.log" "$W/abgleich.txt"
+lauf 1 elternprobe python3 -B "$P/eltern.py" probe
+lauf 1 eltern python3 -B "$P/eltern.py" alle & el=$!
+lauf 1 mischen python3 -B "$P/mischen.py"
+cmp "$D/mischen.log" "$W/mischen.txt"
+lauf 1 bahnenprobe python3 -B "$P/bahnen.py" 3 1 6
+for v in 31 51 52; do
+    lauf 1 "bahnen$v" python3 -B "$P/bahnen.py" "${v:0:1}" "${v:1:1}" 7
+    cmp "$D/bahnen$v.log" "$W/bahnen$v.txt"
+done
+wait "$el"; wait "$kg"
+cmp "$D/eltern.log" "$W/eltern.txt"
+cmp "$D/klassen.log" "$W/klassen.txt"
+echo "Kleine Fälle, Verkettung, Katalognummern, Mischtest und Klassentabellen stimmen mit der Prüfung überein"
+if [[ ${1:-} == --alle ]]; then
+    mkdir -p "$W/programme/wirkung" "$W/daten/wirkung/k2"
+    cp "$A/klasse2_hj.py" "$W/programme/wirkung/"
+    lauf 2 nummernprobe "$P/nummern" 3 1 10 300000 6 0 60
+    lauf 2 k2probe python3 -B "$W/programme/wirkung/klasse2_hj.py" 3 1 8
+    cmp "$W/k2probe.txt" daten/wirkung/k2/p3_j1_M8.txt
+    lauf 2 produktion python3 -B "$P/produktion.py" & pr=$!
+    lauf 2 k211 python3 -B "$W/programme/wirkung/klasse2_hj.py" 3 1 10 & kl=$!
+    wait "$pr"; wait "$kl"
+    cmp "$W/k211.txt" daten/wirkung/n11/klasse2_p3_j1.txt
+    cmp "$W/produktion.txt" "$D/produktion.log"
+    echo "Teilzahlen und Zusammenführung reproduziert, Klasse 2 für j=1 mit eigenen GAP-Tabellen bytegleich"
+fi
