@@ -1,0 +1,15 @@
+profile.py
+basis2048/zentral/zentral.py
+basis2048/Klasse3.csv
+basis2048/eltern/grund.hpp
+basis2048/eltern/fasern.cpp
+basis2048/eltern/eltern.cpp
+basis2048/eltern/aut.hpp
+basis2048/eltern/aut_list.hpp
+basis2048/eltern/klein.txt
+basis2048/eltern/k3.txt
+basis2048/eltern/stabilisatoren.txt
+basis2048/klasse4/stabilisatoren.txt
+daten/drei/e_gl
+daten/vier/hoch_gap
+basis2048/eltern/eltern.txt
