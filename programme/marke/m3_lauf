@@ -1,0 +1,11 @@
+#!/bin/bash
+set -eu
+: "${OMP_NUM_THREADS:?über rechne starten}"
+ulimit -c 0
+name=$1; take=$2; shift 2
+for n in "$@"; do
+  test "$n" -ge 4 && test "$n" -le 10
+  file=daten/marke/m3_${name}_${n}_${take}
+  /usr/bin/time -f '%U %S %e %M' -o "$file.zeit" programme/marke/m3/"$name" "$n" "$take" > "$file.txt"
+  echo "$name $n $take" $(cat "$file.zeit")
+done

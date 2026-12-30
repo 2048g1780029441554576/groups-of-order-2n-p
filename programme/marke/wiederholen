@@ -1,0 +1,39 @@
+#!/bin/bash
+# Eine Stufe je Aufruf. Probelauf und Eichung vor der ersten Vollrechnung.
+set -euo pipefail
+: "${OMP_NUM_THREADS:?über rechne starten}"
+p=programme/marke
+d=daten/marke
+export TMPDIR="$PWD/$d"
+case "$1" in
+  bau)
+    "$p/bau" eltern tafel zwei omega e_eins k4_zaehl fall1 fall2
+    /usr/bin/time -f '%U %S %e %M' g++ -O2 -DK4_CHECK -std=c++20 -march=native -fopenmp -Wall -Wextra -I basis4096/basis2048/eltern "$p/k4_zaehl.cpp" -o "$p/k4_check"
+    ;;
+  probe)
+    n=$2
+    for name in eltern tafel zwei omega e_eins vier; do PROBE=31 "$p/reihe" "$name" "$n"; done
+    ;;
+  lauf)
+    shift
+    for name in klein dual e_eins eltern tafel zwei omega vier ketten; do
+      "$p/reihe" "$name" "$@"
+    done
+    python3 -B "$p/pruefen.py" "$@"
+    ;;
+  eich)
+    python3 -B "$p/eich768.py"
+    python3 -B "$p/gesamt.py" 4 5 6 7 8 9
+    ;;
+  kontrolle)
+    python3 -B "$p/k4_kontrolle.py" 6 7 8 9 10
+    ;;
+  export)
+    python3 -B "$p/export.py" 10
+    python3 -B "$p/abschluss.py"
+    ;;
+  schaetzung)
+    python3 -B "$p/schaetzung.py" 10 11 12
+    ;;
+  *) exit 2;;
+esac

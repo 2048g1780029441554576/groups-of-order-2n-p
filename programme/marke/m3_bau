@@ -1,0 +1,16 @@
+#!/bin/bash
+set -eu
+: "${OMP_NUM_THREADS:?über rechne starten}"
+export TMPDIR="$PWD/daten/marke"
+for name in "$@"; do
+  dir=programme/marke/m3
+  flags=()
+  src=hoch
+  case $name in
+    frei) flags=(-DFREI -DWECHSEL);;
+    norm) ;;
+    drei) src=drei;;
+    *) exit 2;;
+  esac
+  /usr/bin/time -f "$name %U %S %e %M" g++ -O3 -march=native -std=c++20 -Wall -fopenmp -I basis4096/basis2048/eltern "${flags[@]}" "$dir/$src.cpp" -o "$dir/$name"
+done

@@ -1,0 +1,9 @@
+#!/bin/bash
+set -eu
+: "${OMP_NUM_THREADS:?über rechne starten}"
+d=daten/marke
+o=$1; a=$2; b=$3; path=$d/gap_${o}_${a}_${b}
+printf 'ORD:=%s;;VON:=%s;;BIS:=%s;;Read("programme/eichung.g");\n' "$o" "$a" "$b" > "$path.g"
+/usr/bin/time -f '%U %S %e %M' -o "$path.zeit" ~/.local/share/gruppen-lean/ketten/gap/gaprun -q "$path.g" </dev/null > "$path.txt" 2> "$path.err"
+awk -F';' -v n="$o" -v from="$a" -v to="$b" 'NF==5 && $1==n {s+=$5} END{if(s!=to-from+1)exit 1}' "$path.txt"
+cat "$path.zeit"
