@@ -1,0 +1,52 @@
+#!/bin/bash
+# Aufruf in der Projektwurzel. Mit --gap einschließlich der GAP-Klassen.
+# Standardmäßig nur Vergleich der eingefrorenen Zahlen und der Ergebnis-CSV.
+set -euo pipefail
+unset PYTHONOPTIMIZE ALLE
+p=programme/marke/l4
+d=daten/marke/l4
+mkdir -p "$d"
+[[ $# == 0 || ( $# == 1 && $1 == --gap ) ]] || exit 2
+gemessen(){
+    local t=$1 name=$2
+    shift 2
+    ./rechne "$t" 1 /usr/bin/time -f "%U %S %e %M" -o "$d/$name.time" "$@"
+}
+parallel_ende(){
+    local pid status=0
+    for pid in "$@"; do wait "$pid" || status=1; done
+    return "$status"
+}
+if [[ ${1:-} == --gap ]]; then
+    gemessen 1 eingang python3 -B "$p/input.py" 11
+    pids=()
+    for i in dir 1 2 3; do
+        gemessen 1 "gap.$i" bash "$p/gaplauf" "$i" & pids+=("$!")
+    done
+    parallel_ende "${pids[@]}"
+fi
+pids=()
+for a in op null; do
+    gemessen 1 "bau.$a" g++ -O3 -march=native -Wall -std=c++20 -fopenmp "$p/$a.cpp" -o "$p/$a" & pids+=("$!")
+done
+gemessen 1 bau.rang bash "$p/bau_rang" & pids+=("$!")
+gemessen 1 module python3 -B "$p/modules0.py" & pids+=("$!")
+parallel_ende "${pids[@]}"
+for n in 8 10 11; do
+    gemessen 1 "null$n" "$p/null" 3 "$n" 0 test >"$d/null$n" 2>"$d/null$n.log" & a=$!
+    gemessen 1 "op$n" "$p/op" 3 "$n" 0 0 3 10 >"$d/op$n" 2>"$d/op$n.log" & b=$!
+    gemessen 3 "pos$n" "$p/rang" 3 "$n" >"$d/pos$n" 2>"$d/pos$n.log" & c=$!
+    parallel_ende "$a" "$b" "$c"
+    gemessen 1 "eich$n" python3 -B "$p/auswertung.py" "$n" >"$d/eich$n.log"
+    head -n 3 "$d/eich$n.log"
+    gemessen 1 "eins$n" python3 -B "$p/eins.py" "$n" >"$d/eins$n.log"
+    if [[ $n -ge 10 ]]; then
+        label=probe4
+        if [[ $n == 11 ]]; then label=direkt4; fi
+        gemessen 3 "$label" env ALLE=1 "$p/op" 3 "$n" 0 4 2 3 >"$d/$label" 2>"$d/$label.log"
+        ./rechne 1 1 python3 -B "$p/vier.py" "$n" >"$d/vier$n.log"
+        head -n 1 "$d/vier$n.log"
+    fi
+done
+./rechne 1 1 python3 -B "$p/vergleich.py" >"$d/vergleich.log"
+cat "$d/vergleich.log"

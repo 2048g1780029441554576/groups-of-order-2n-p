@@ -1,0 +1,14 @@
+#!/bin/bash
+set -euo pipefail
+export TEIL=$1
+p=programme/marke/l4
+d=daten/marke/l4
+a=paare
+if [[ $1 == dir ]]; then a=dir; fi
+"$HOME/.local/share/gruppen-lean/ketten/gap/gaprun" -q -A -T "$p/$a.g" </dev/null >"$d/gap.$1.log" 2>&1
+if grep -q '^Error' "$d/gap.$1.log"; then cat "$d/gap.$1.log";exit 1;fi
+if [[ $1 == dir ]]; then
+    [[ $(grep -cE '^([157]|17) (2|4) [0-9]+ [0-9]+ [0-9]+ ' "$d/paar.dir") -ge 1 ]]
+else
+    [[ $(grep -c '^E ' "$d/paar.$1") == $(wc -l <"$d/ein.$1") ]]
+fi
