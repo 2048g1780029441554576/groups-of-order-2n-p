@@ -18,6 +18,8 @@ The number of groups of order `2^n * p`, up to isomorphism, for **every odd prim
 - For n = 10 and n = 11, the number of 2-groups agrees with the published value for order 1024 and with our Lean proof for order 2048. All other contributions were computed in two separate ways. The proof states which inputs these ways share.
 - For n ≤ 9, all 11,163 totals we compared agree with a public table of known group numbers.
 
+**Overview of all three repositories:** [Methods and guide to the proofs](https://github.com/2048g1780029441554576/groups-of-order-8192-and-formulas/blob/main/docs/en/Methods_and_guide_to_the_proofs_EN.pdf) (results, main ideas, where to find each proof).
+
 ## Where to find what
 | | English | Deutsch |
 |---|---|---|
