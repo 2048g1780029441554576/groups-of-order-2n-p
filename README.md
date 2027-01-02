@@ -2,6 +2,8 @@
 
 The number of groups of order `2^n * p`, up to isomorphism, for **every odd prime p** and every exponent **n ≤ 11**. The number for order 4096, on which the proof builds, is included as well.
 
+**Three related projects:** [Order 2048, with Lean proof](https://github.com/2048g1780029441554576/groups-of-order-2048) · **Orders 2ⁿ·p and 4096** (this one) · [Order 8192, formulas and further orders](https://github.com/2048g1780029441554576/groups-of-order-8192-and-formulas)
+
 | Order | Number of groups |
 |---|---:|
 | 3072 = 2¹⁰·3 | **3,183,693,114,638** |
@@ -32,6 +34,8 @@ The number of groups of order `2^n * p`, up to isomorphism, for **every odd prim
 | [`programme/`](programme) | All programs for 2ⁿ·p, with a [guide to checking the results](programme/README.md) |
 | [`ergebnisse/`](ergebnisse) | Result tables, one line per profile |
 | [Releases](https://github.com/2048g1780029441554576/groups-of-order-2n-p/releases) | Complete packages with programs, inputs and logs: `Gruppen_2hoch_n_mal_p_bis_n11.zip` (179 MB) for 2ⁿ·p and `Gruppen_4096_Alle_Unterlagen.zip` (48 MB) for order 4096 |
+
+**Found an error or have a question?** Please open an [issue](https://github.com/2048g1780029441554576/groups-of-order-2n-p/issues). Short hints are welcome, too.
 
 ## Compute a number yourself
 ```bash
