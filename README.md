@@ -27,7 +27,7 @@ The number of groups of order `2^n * p`, up to isomorphism, for **every odd prim
 |---|---|---|
 | **Orders 2ⁿ·p** (start here) | [`Proof_Groups_2_to_n_times_p_EN.pdf`](docs/en/Proof_Groups_2_to_n_times_p_EN.pdf) (73 pages) | [`Beweis_Gruppen_2hoch_n_mal_p_DE.pdf`](docs/de/Beweis_Gruppen_2hoch_n_mal_p_DE.pdf) (74 Seiten) |
 | **Order 4096** (used by the proof above) | [`Proof_Groups_4096_EN.pdf`](docs/en/Proof_Groups_4096_EN.pdf) (105 pages) | [`Beweis_Gruppen_4096_DE.pdf`](docs/de/Beweis_Gruppen_4096_DE.pdf) (109 Seiten) |
-| **Order 2048** | [separate repository](https://github.com/2048g1780029441554576/groups-of-order-2048), with the Lean proof | |
+| **Order 2048** | [separate repository](https://github.com/2048g1780029441554576/groups-of-order-2048), with the Lean proof | [eigenes Projekt](https://github.com/2048g1780029441554576/groups-of-order-2048), mit dem Lean-Beweis |
 
 | Folder | Contents |
 |---|---|
